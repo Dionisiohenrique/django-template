@@ -1,0 +1,17 @@
+.git
+.gitignore
+.dockerignore
+.venv
+.venv-*
+__pycache__
+*.pyc
+*.pyo
+db.sqlite3
+.coverage
+.pytest_cache
+htmlcov
+.DS_Store
+node_modules
+.vscode
+.idea
+README.md
